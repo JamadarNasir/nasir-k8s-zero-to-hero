@@ -1,0 +1,4 @@
+apiVersion: 1.0
+Kind: pod
+metadata:
+  my-pod
